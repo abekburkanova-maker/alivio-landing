@@ -1,0 +1,54 @@
+.howItWork-head {
+    display: flex;
+    justify-content: space-between;
+}
+
+.how {
+    padding-top: 170px;
+}
+
+.rightSide {
+    p {
+        margin-top: 25px;
+        max-width: 670px;
+    }
+}
+
+.howItWork-cards {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 150px;
+}
+
+.card {
+    position: relative;
+}
+
+.number {
+    position: absolute;
+    left: 10px;
+    top: 20px;
+}
+
+.description {
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 45px;
+    text-align: center;
+    color: black;
+    padding-top: 55px;
+    padding-bottom: 55px;
+}
+
+.card-image {
+    margin-top: 60px;
+}
+
+.n2 {
+    margin-top: 287px;
+}
+
+.n3 {
+    margin-top: 53px;
+}

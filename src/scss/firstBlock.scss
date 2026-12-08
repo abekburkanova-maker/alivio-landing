@@ -1,0 +1,26 @@
+.firstBlock {
+    background-size: cover;
+    height: 895px;
+
+    p {
+        margin-bottom: 60px;
+    }
+}
+.first-container {
+    max-width: 770px;
+    padding: 179px;
+}
+.firstBlock-img {
+    position:absolute;
+    left: -240spx;
+    top: 87px;
+    z-index: -1;
+}
+h2 {
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 80px;
+    color: #01996D;
+}
+

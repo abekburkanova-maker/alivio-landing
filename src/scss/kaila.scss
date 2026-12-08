@@ -1,0 +1,42 @@
+
+.kaila {
+    background-color: #245852;
+    padding: 150px 0;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+.kaila-text {
+    padding: 160px 0 150px;
+
+    p {
+        margin-bottom: 30px;
+    }
+}
+
+.white {
+    color: white;
+}
+
+.kaila-wrapper {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    max-width: 895px;
+}
+.video-img {
+    width: 100%;
+    display: block;
+    border-radius: 16px;
+}
+.play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}

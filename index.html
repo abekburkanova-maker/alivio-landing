@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/css/style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-logo"><img src="./src/img/Logo.svg" alt="logo"></div>
+        <div class="header-menu">
+            <a href="#firstBlock">Why Alivio</a>
+            <a href="#howItWork">Solutions</a>
+            <a href="#kaila">Community</a>
+            <a href="#product">Pricing</a>
+        </div>
+        <div class="header-buttons">
+            <a href="" class="sign">Sign in</a>
+            <button class="button">Start Trial</button>
+        </div>
+    </header>
+    <section class="firstBlock" id="firstBlock">
+        <div class="first-container">
+            <h1>
+                Be aware, <br>
+                Manage well.
+            </h1>
+            <p>
+                Everyone experiences stress in different ways.
+                Let Alivio guide you, in a personalized journal
+                experience, to overcome your stress.
+            </p>
+            <button class="button">Find Your Way</button>
+        </div>
+        <img class="firstBlock-img" src="./src/img/Group 29.jpg" alt="">
+    </section>
+    <section class="howItWork" id="howItWork">
+        <div class="how-container">How it works</div>
+        <div class="howItWork-head container">
+            <div class="leftSide">
+                <h2>
+                    Understand & Release<br>
+                    the stress in 3 steps
+                </h2>
+            </div>
+            <div class="rightSide">
+                <p>
+                    Alivio offers as many journals it takes, tackling different areas such as
+                anxiety, overwhelmedness, sadness, or anger, and a variety of personal
+                causes, to help you become aware of your emotions, and guide you in how
+                to manage stress.
+                </p>
+            </div>
+        </div>
+        <div class="howItWork-cards">
+            <div class="card">
+                <div class="number"><img src="./src/icons/Logo.png" alt="01"></div>
+                <div class="description">Personalize</div>
+                <p>Answer a quick survey about how you<br>
+                    express yourself, what causes you stress,<br>
+                    and what area would you like to work on.<br>
+                    This way, we can fully personalize your<br>
+                    journal!</p>
+                <div class="card-image"><img src="./src/img/Rectangle 30.png" alt=""></div>
+            </div>
+            <div class="card n2">
+                <div class="number"><img src="./src/icons/03.png" alt="02"></div>
+                <div class="description">Write & Understand</div>
+                <p>Write, draw, reflect, understand. Alivio will<br>
+                    guide you through the prompts and will help<br>
+                    you manage your stress!</p>
+                <div class="card-image"><img src="./src/img/BG.jpg" alt=""></div>
+            </div>
+            <div class="card n3">
+                <div class="number"><img src="./src/icons/01.png" alt="03"></div>
+                <div class="description">Alivio!</div>
+                <p>
+                    Now you are aware, and have a way to manage<br>
+                    and overcome your own stress.<br>
+                    What are you waiting for? Alivio today!
+                </p>
+                <div class="card-image"><img src="./src/img/Group 29.png" alt=""></div>
+            </div>
+        </div>
+    </section>
+    <section class="kaila" id="kaila">
+        <div class="kaila-text">
+            <h2 class="white">
+                Let's hear about<br>
+                Kayla's success story
+            </h2>
+            <p class="white">
+                See how well Alivio works in a real customer’s life.
+            </p>
+            <button class="button">Let’s get started</button>
+        </div>
+        <div class="kaila-video">
+            <div class="kaila-wrapper">
+                <img class="video-img" src="./src/img/Rectangle 8.png" alt="">
+                <button class="play-btn" aria-label="Play-video">
+                    <img src="./src/img/play-white.png" alt="Play">
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="product" id="product">
+        <div class="product-images">
+            <div class="product-img">
+                <img src="./src/img/Image.jpg" alt="woman">
+            </div>
+            <div class="product-img-card">
+                <img src="./src/img/Image.png" alt="card">
+            </div>
+        </div>
+        <div class="product-text">
+            <div class="product-text__head">
+                <h1  class="our">Our product</h1>
+                <h2>
+                    You tell us your stress,<br>
+                    We make your diary
+                </h2>
+                <p>
+                    Everyone experiences it, and in different ways.<br>
+                    Let Alivio guide you, in a personalized journal experience, to<br>
+                    overcome your stress.
+                </p>
+                     <button class="button">Find Your Way</button>
+            </div>
+
+
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="alivio">
+            Alivio
+        </div>
+        <a href="">Why Alivio</a>
+        <a href="">Solutions</a>
+        <a href="">Community</a>
+        <a href="">Pricing</a>
+    </footer>
+
+
+    <script>
+        const burger = document.querySelector(".header-nav__burger");
+        const menu = document.querySelector(".header-nav__ul");
+
+        burger.addEventListener("click", () => {
+            menu.classList.toggle("active");
+        })
+    </script>
+</body>
+
+</html>

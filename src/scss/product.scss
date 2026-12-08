@@ -1,0 +1,32 @@
+.product {
+    margin-top: 440px;
+    display: flex;
+    justify-content: center;
+    gap: 85px;
+}
+.product-images {
+    position: relative;
+}
+.product-img {
+    position: absolute;
+    z-index: 2;
+    left: -386px;
+    bottom: -32px;
+}
+.product-img-card {
+    position: absolute;
+    left: -307px;
+    bottom: 16px;
+}
+.product-text__head {
+    position: relative;
+    left: 320px;
+    top: -228px;
+}
+.our {
+    font-family: Lato;
+font-weight: 600;
+font-size: 25px;
+line-height: 40px;
+color: #414141;
+}
